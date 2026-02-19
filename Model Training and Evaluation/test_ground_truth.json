@@ -1,0 +1,24 @@
+{
+  "_comment": "Module 4 Ground Truth File — PCB Defect Detection",
+  "_instructions": [
+    "Add one entry per image pair base-name (without _temp.jpg / _test.jpg suffix).",
+    "Each entry is a list of ground-truth defects for that image.",
+    "Fields: 'class' (one of the 6 defect class names), 'cx' and 'cy' (centroid pixel coords).",
+    "Predictions within 32 px of the ground-truth centroid AND matching class are counted as 'matched'.",
+    "Set GROUND_TRUTH_JSON = None in Single_Test.py to skip GT comparison."
+  ],
+  "_example_entry": {
+    "00041000": [
+      {"class": "Mouse_bite", "cx": 143, "cy": 97},
+      {"class": "Spur",       "cx": 210, "cy": 185}
+    ]
+  },
+  "_valid_classes": [
+    "Missing_hole",
+    "Mouse_bite",
+    "Open_circuit",
+    "Short",
+    "Spur",
+    "Spurious_copper"
+  ]
+}
